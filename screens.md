@@ -1,0 +1,2 @@
+![](https://raw.githubusercontent.com/vladGorbunov/FieldControl-original/master/oldScreens/Items%20list%20-%20Lotus%20Notes%202018-09-07%2018.01.41.png)
+![](https://raw.githubusercontent.com/vladGorbunov/FieldControl-original/master/oldScreens/NotesItem%20actions%20(target%20document)%20-%20Lotus%20Notes%202018-09-07%2018.00.17.png)
